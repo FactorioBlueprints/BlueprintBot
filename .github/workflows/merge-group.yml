@@ -198,7 +198,7 @@ jobs:
         with:
           submodules: true
           persist-credentials: false
-      - uses: reviewdog/action-yamllint@072d1a6ca6f5a03de10f492f6119fcbc8d47302b # v1.25.4
+      - uses: reviewdog/action-yamllint@b2c5cf322ce44e2ef076279842f3feb41ae92a70 # v1.26.1
         with:
           reporter: github-pr-check
           fail_on_error: true
